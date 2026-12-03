@@ -1,0 +1,4 @@
+FORTBASE — demonstração fictícia
+Abra index.html ou publique todos os arquivos no GitHub Pages.
+Em script.js, configure WHATSAPP com DDI, DDD e número comercial (somente dígitos). Sem número, o site mostra a mensagem para copiar, sem enviar dados.
+Edite o catálogo em data. Produtos ilustrativos, sem preços ou estoque reais. As imagens SVG locais são ilustrações originais simplificadas, não fotografias. Substitua por fotos autorizadas da loja real. Não há servidor, pagamento ou cálculo de frete. A lista é salva localmente no navegador.
